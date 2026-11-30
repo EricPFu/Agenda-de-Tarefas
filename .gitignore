@@ -1,0 +1,13 @@
+# Configurações locais e segredos
+.env
+config/config.local.php
+
+# Sistema operacional / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs e arquivos temporários
+*.log
+*.tmp
