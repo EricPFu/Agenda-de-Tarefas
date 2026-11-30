@@ -121,6 +121,7 @@ Salve as capturas de tela reais do sistema em `docs/screenshots/`:
 - `01-login.png` — tela de login ou cadastro.
 - `02-dashboard.png` — dashboard com a lista de tarefas.
 - `03-nova-tarefa.png` — formulário de adição de tarefa.
+- `04-tarefa.png` — formulário com a tarefa adicionada.
 
 Tire os prints depois de executar o projeto no navegador. Não há imagens fictícias no lugar das telas reais.
 
@@ -129,6 +130,21 @@ Tire os prints depois de executar o projeto no navegador. Não há imagens fict�
 - Não publique senhas reais nem credenciais de produção.
 - Para um ambiente de produção, configure credenciais por variáveis de ambiente, HTTPS, cookies de sessão seguros, limites de tentativas de login e política de backup.
 - O projeto foi preparado como aplicação acadêmica/local. Antes de disponibilizá-lo publicamente na internet, revise e fortaleça a configuração do servidor.
+
+## 📸 Capturas de Tela do Sistema
+
+### Tela de Login
+![Tela de Login](docs/screenshots/login.png)
+
+### Painel Principal
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Cadastro de Nova Tarefa
+![Nova Tarefa](docs/screenshots/nova-tarefa.png)
+
+### Lista de Tarefas
+![Tarefas Cadastradas](docs/screenshots/tarefas.png)
+
 
 ## Autor
 
