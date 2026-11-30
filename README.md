@@ -1,4 +1,4 @@
-# TaskManager
+# Agenda de Tarefas
 
 Sistema web de gerenciamento de tarefas desenvolvido em **PHP 8+**, **MySQL**, HTML, CSS e JavaScript, utilizando arquitetura **MVC** e padrões de projeto.
 
@@ -140,12 +140,13 @@ Tire os prints depois de executar o projeto no navegador. Não há imagens fict�
 ![Dashboard](docs/screenshots/dashboard.png)
 
 ### Cadastro de Nova Tarefa
-![Nova Tarefa](docs/screenshots/nova-tarefa.png)
+![Nova Tarefa](docs/screenshots/nova_tarefa.png)
 
 ### Lista de Tarefas
-![Tarefas Cadastradas](docs/screenshots/tarefas.png)
+![Tarefas Cadastradas](docs/screenshots/tarefa.png)
 
 
 ## Autor
 
-Projeto acadêmico — TaskManager.
+— Eric Pacheco Fernandes
+— RA: 1214944-1.
