@@ -1,0 +1,6 @@
+Coloque nesta pasta os prints reais do projeto em funcionamento:
+01-login.png
+02-dashboard.png
+03-nova-tarefa.png
+
+As capturas devem ser feitas no navegador após executar a aplicação localmente.

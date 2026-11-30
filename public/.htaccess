@@ -1,0 +1,12 @@
+Options -Indexes
+RewriteEngine On
+
+# Impede acesso direto a arquivos ocultos.
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Encaminha URLs amigáveis para o front controller.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
