@@ -48,7 +48,7 @@ A classe `ModelFactory` centraliza a criação dos Models. Os Controllers solici
 
 > Observação acadêmica: o projeto utiliza uma Factory simples para demonstrar o princípio de criação centralizada de objetos.
 
-## Como executar com XAMPP
+## Executar com XAMPP
 
 1. Instale e abra o XAMPP.
 2. Inicie os serviços **Apache** e **MySQL**.
@@ -59,10 +59,6 @@ A classe `ModelFactory` centraliza a criação dos Models. Os Controllers solici
 6. Confira as credenciais em `config/config.php`. No XAMPP padrão, normalmente o usuário é `root` e a senha fica vazia.
 7. Acesse `http://localhost/TaskManager/public/`.
 8. Crie sua conta na tela de cadastro e comece a usar.
-
-### Requisitos do Apache
-
-O arquivo `public/.htaccess` utiliza `mod_rewrite` para as URLs amigáveis. No XAMPP, verifique se `mod_rewrite` está habilitado e se `AllowOverride All` está permitido para `htdocs`. Se alterar essa configuração, reinicie o Apache.
 
 ## Estrutura de pastas
 
@@ -85,51 +81,6 @@ TaskManager/
 ├── LICENSE
 └── README.md
 ```
-
-## Banco de dados
-
-O script `database/taskmanager.sql` cria o banco `taskmanager` e as tabelas:
-
-- `users`: dados básicos dos usuários e hash da senha.
-- `tasks`: tarefas relacionadas ao usuário por chave estrangeira.
-
-As tarefas possuem `user_id`, e as operações de leitura, edição e exclusão sempre filtram pelo ID do usuário autenticado.
-
-## Publicar no GitHub
-
-1. Crie um repositório público chamado `TaskManager` no GitHub.
-2. Extraia o ZIP e abra a pasta do projeto no VS Code.
-3. Abra o terminal nessa pasta e execute:
-
-```bash
-git init
-git add .
-git commit -m "Projeto inicial TaskManager"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/TaskManager.git
-git push -u origin main
-```
-
-Substitua `SEU-USUARIO` pelo seu nome de usuário do GitHub.
-
-Se preferir, também é possível usar o GitHub Desktop: adicione a pasta local como repositório e clique em **Publish repository**.
-
-## Prints para a atividade
-
-Salve as capturas de tela reais do sistema em `docs/screenshots/`:
-
-- `01-login.png` — tela de login ou cadastro.
-- `02-dashboard.png` — dashboard com a lista de tarefas.
-- `03-nova-tarefa.png` — formulário de adição de tarefa.
-- `04-tarefa.png` — formulário com a tarefa adicionada.
-
-Tire os prints depois de executar o projeto no navegador. Não há imagens fictícias no lugar das telas reais.
-
-## Observações de segurança
-
-- Não publique senhas reais nem credenciais de produção.
-- Para um ambiente de produção, configure credenciais por variáveis de ambiente, HTTPS, cookies de sessão seguros, limites de tentativas de login e política de backup.
-- O projeto foi preparado como aplicação acadêmica/local. Antes de disponibilizá-lo publicamente na internet, revise e fortaleça a configuração do servidor.
 
 ## 📸 Capturas de Tela do Sistema
 
