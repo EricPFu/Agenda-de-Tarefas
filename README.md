@@ -6,7 +6,7 @@ O projeto foi desenvolvido para fins acadêmicos e demonstra cadastro, autentica
 
 ## Identidade visual
 
-Interface escura e minimalista, com fundo preto/grafite, dois tons de dourado, cantos arredondados e layout responsivo.
+Interface escura e layout minimalista, com fundo preto/grafite, dois tons de dourado e cantos arredondados.
 
 ## Funcionalidades
 
@@ -46,7 +46,7 @@ A classe `Database` possui construtor privado e método estático `getInstance()
 
 A classe `ModelFactory` centraliza a criação dos Models. Os Controllers solicitam um Model pelo identificador (`user` ou `task`) sem precisar instanciar diretamente as classes concretas.
 
-> Observação acadêmica: o projeto utiliza uma Factory simples para demonstrar o princípio de criação centralizada de objetos.
+> Observação: o projeto utiliza uma Factory simples para demonstrar o princípio de criação centralizada de objetos.
 
 ## Executar com XAMPP
 
