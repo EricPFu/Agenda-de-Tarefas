@@ -60,6 +60,8 @@ A classe `ModelFactory` centraliza a criação dos Models. Os Controllers solici
 7. Acesse `http://localhost/TaskManager/public/`.
 8. Crie sua conta na tela de cadastro e comece a usar.
 
+> Observação: o e-mail pode ser de sua preferência como: nome@exemplo.com (fictício), e a senha de 8 dígitos também de sua preferência.
+
 ## Estrutura de pastas
 
 ```text
